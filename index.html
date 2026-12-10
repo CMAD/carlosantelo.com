@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carlos Antelo</title>
+<meta name="description" content="Carlos Antelo: engineer with 18+ years across software engineering, DevOps, SRE, release engineering and security automation.">
+<style>
+  :root {
+    --ink: #1c1c1a;
+    --muted: #6b6a64;
+    --rule: #e2e0d8;
+    --paper: #fbfaf6;
+    --accent: #2f5d50;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink: #e9e7e0; --muted: #a29f95; --rule: #34332f; --paper: #161615; --accent: #8fc1ad; }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--paper); color: var(--ink);
+    font: 17px/1.6 ui-serif, "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  }
+  main { max-width: 44rem; margin: 0 auto; padding: 4.5rem 1.5rem 5rem; }
+  header h1 { font-size: 2.4rem; line-height: 1.1; margin: 0 0 .35rem; font-weight: 600; letter-spacing: -.01em; }
+  .where { color: var(--muted); font: 15px/1.5 ui-sans-serif, -apple-system, "Segoe UI", sans-serif; margin: 0 0 1.6rem; }
+  .intro { font-size: 1.12rem; margin: 0 0 1.4rem; }
+  .contact { font: 15px/1.5 ui-sans-serif, -apple-system, "Segoe UI", sans-serif; margin: 0; }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  h2 {
+    font: 600 13px/1.4 ui-sans-serif, -apple-system, "Segoe UI", sans-serif;
+    text-transform: uppercase; letter-spacing: .12em; color: var(--muted);
+    margin: 3.2rem 0 1.2rem; padding-bottom: .5rem; border-bottom: 1px solid var(--rule);
+  }
+  .job { margin: 0 0 1.9rem; }
+  .job-head { display: flex; justify-content: space-between; gap: 1rem; align-items: baseline; flex-wrap: wrap; }
+  .job-head h3 { font-size: 1.08rem; margin: 0; font-weight: 600; }
+  .dates { color: var(--muted); font: 14px/1.4 ui-sans-serif, -apple-system, "Segoe UI", sans-serif; white-space: nowrap; }
+  .role { color: var(--muted); margin: .1rem 0 .5rem; font-style: italic; }
+  ul { margin: .3rem 0 0; padding-left: 1.1rem; }
+  li { margin: .3rem 0; }
+  li strong { font-weight: 600; }
+  .todo { background: #fff2b3; color: #5a4a00; padding: 0 .25rem; border-radius: 3px; font-style: normal; }
+  .skills { columns: 3 10rem; column-gap: 2rem; list-style: none; padding: 0;
+            font: 15px/1.5 ui-sans-serif, -apple-system, "Segoe UI", sans-serif; }
+  .skills li { margin: .15rem 0; break-inside: avoid; }
+  .skills + .skills { margin-top: 1rem; }
+  .plain { margin: 0; }
+  footer { margin-top: 3.5rem; color: var(--muted); font: 13px/1.5 ui-sans-serif, -apple-system, "Segoe UI", sans-serif; }
+  @media print {
+    body { background: #fff; font-size: 11pt; }
+    main { padding: 0; max-width: none; }
+    h2 { margin-top: 1.6rem; }
+    .todo { background: none; }
+  }
+  nav { font: 14px/1.5 ui-sans-serif, -apple-system, "Segoe UI", sans-serif; margin: 0 0 2.2rem; }
+  nav a { margin-right: 1.1rem; }
+  nav a[aria-current] { color: var(--ink); text-decoration: none; font-weight: 600; }
+</style>
+</head>
+<body>
+<main>
+<nav><a href="index.html" aria-current="page">CV</a><a href="about.html">About</a></nav>
+
+<header>
+  <h1>Carlos Antelo</h1>
+  <p class="where">Montevideo, Uruguay · UTC−3 · remote</p>
+  <p class="intro">I'm an engineer with 18+ years across software engineering, DevOps, SRE, release engineering and security automation, working as architect and team lead. I'm currently at Globant, and I use agentic AI heavily in my day-to-day engineering work.</p>
+  <p class="contact"><a href="mailto:carlosantelo@fastmail.com">carlosantelo@fastmail.com</a></p>
+</header>
+
+<section>
+  <h2>Experience</h2>
+
+  <div class="job">
+    <div class="job-head"><h3>Globant</h3><span class="dates">May 2019 – present</span></div>
+    <ul>
+      <li><strong>Glob.AI OS</strong>, Globant's enterprise AI platform (2025 – present). DevOps lead, working with product on release and distribution: how the platform is versioned and published, and how customers get it and its documentation. Working with fully agentic development throughout 2026.</li>
+      <li><strong>Security team lead, US sports &amp; entertainment venue</strong> (2024 – 2025). Took over the team with new staff and a mandate to automate; scope covered GRC, pentesting and threat modeling. Built a toolkit integrating data sources into automated reports, tests and monitoring for threat-surface analysis.</li>
+      <li><strong>Data platform, global design-software company</strong> (2022 – 2024). Python tooling for schema backward-compatibility and performance: test harnesses, transpilers and the database transformations. Supervised JavaScript developers on a connected-data export; split large bulk extractions with heuristics that balanced throughput against SQL connection limits; AWS DMS, Glue and Aurora operations and SQL tuning.</li>
+      <li><strong>Architect, AI testing startup</strong> (2021 – 2022). Designed the original auth system and permission model and the asset-management server; proposed a fix for unreliable blocking API calls using caching and resumable operations, avoiding a major rewrite; contributed across backend code, release automation and AWS infrastructure.</li>
+      <li><strong>Industrial automation company</strong> (2019 – 2021). Helped maintain a custom CI/CD platform used by dozens of teams: build dispatch from webhook payloads, status reporting, cleanup of abandoned branches. Later, a “pipeline of pipelines” project providing best practices to other teams, Kubernetes cluster provisioning tests, and certificate and DNS automation.</li>
+      <li><strong>Insurance technology company</strong> (2019 – 2020). Developer-productivity team and release-train rotation; contributed to migrating ad-hoc Jenkins jobs to a pipeline library with a repository scanner.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-head"><h3>AgilityFeat <span style="font-weight:400">(US, remote)</span></h3><span class="dates">Sep 2018 – May 2019</span></div>
+    <p class="role">DevOps Consultant</p>
+    <ul><li>SRE for a US SaaS client, maintaining AWS infrastructure, mainly provisioning.</li></ul>
+  </div>
+
+  <div class="job">
+    <div class="job-head"><h3>Globant</h3><span class="dates">Oct 2015 – Sep 2018</span></div>
+    <p class="role">DevOps Engineer</p>
+    <ul>
+      <li><strong>Major streaming service.</strong> Part of an effort to improve release management: application packaging, internal API publication with versioning and documentation standards, shared client libraries and mocking infrastructure, additive-only schema changes, test harnesses without environment-specific data dependencies.</li>
+      <li><strong>Video-on-demand service.</strong> Helped manage video-encoding workloads on hybrid on-prem + AWS infrastructure: Docker microservices, Ceph, Terraform, Consul, Puppet.</li>
+      <li><strong>Newswire company.</strong> Practice audit and roadmap for AWS resource and security improvements; kick-started release automation and centralized logging.</li>
+      <li><strong>Airline.</strong> DevOps team support; video presentations on monitoring and OS-level troubleshooting; owned a proof of concept for self-service dev environments.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-head"><h3>Netlabs</h3><span class="dates">2012 – Sep 2015</span></div>
+    <p class="role">Senior System Administrator</p>
+    <ul>
+      <li>Managed the portals of a national government IT agency and its e-government case-management platform.</li>
+      <li>Introduced Puppet and configuration management, automatic remediation, and monitoring requirements sourced from failure analysis.</li>
+      <li>Worked with external providers to improve release automation across contractors and specialized teams; advised on non-functional requirements; led knowledge-transfer initiatives.</li>
+      <li>Member of the security incident response team.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-head"><h3>Uruhost</h3><span class="dates">2007 – 2012</span></div>
+    <p class="role">Developer and System Administrator</p>
+    <ul>
+      <li>Built systems for pharma and commodity brokers; ran availability-sensitive services for small businesses.</li>
+      <li>Redesigned the server architecture on LXC containers (circa 2011); audited failed projects; introduced feasibility studies, versioning and source control.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Skills</h2>
+  <ul class="skills">
+    <li>Software engineering</li><li>DevOps</li><li>SRE</li>
+    <li>Release engineering &amp; distribution</li><li>Security automation</li><li>Agentic development</li>
+  </ul>
+  <ul class="skills">
+    <li>Kubernetes</li><li>Terraform</li><li>AWS</li><li>Azure</li><li>GCP</li>
+    <li>Node.js</li><li>Python</li><li>Java</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Languages &amp; education</h2>
+  <p class="plain">Spanish (native), English (advanced). Self-taught, through online resources, the local open-source community and on-the-job experience.</p>
+</section>
+
+<footer>© 2026 Carlos Antelo</footer>
+</main>
+</body>
+</html>
