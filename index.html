@@ -11,12 +11,15 @@
     --muted: #6b6a64;
     --rule: #e2e0d8;
     --paper: #fbfaf6;
-    --accent: #2f5d50;
+    --accent: #2f6fa3;
+    --celeste: #75aadb;
   }
   @media (prefers-color-scheme: dark) {
-    :root { --ink: #e9e7e0; --muted: #a29f95; --rule: #34332f; --paper: #161615; --accent: #8fc1ad; }
+    :root { --ink: #e9e7e0; --muted: #a29f95; --rule: #34332f; --paper: #161615; --accent: #9cc6ea; --celeste: #75aadb; }
   }
   * { box-sizing: border-box; }
+  body { border-top: 4px solid var(--celeste); }
+  h2 { border-bottom-color: var(--celeste) !important; }
   html { -webkit-text-size-adjust: 100%; }
   body {
     margin: 0; background: var(--paper); color: var(--ink);
@@ -57,6 +60,9 @@
   nav { font: 14px/1.5 ui-sans-serif, -apple-system, "Segoe UI", sans-serif; margin: 0 0 2.2rem; }
   nav a { margin-right: 1.1rem; }
   nav a[aria-current] { color: var(--ink); text-decoration: none; font-weight: 600; }
+  /* celeste accents */
+  li::marker { color: var(--celeste); }
+  .more { font: 15px/1.5 ui-sans-serif, -apple-system, "Segoe UI", sans-serif; margin: 0 0 1rem; }
 </style>
 </head>
 <body>
@@ -66,8 +72,11 @@
 <header>
   <h1>Carlos Antelo</h1>
   <p class="where">Montevideo, Uruguay · UTC−3 · remote</p>
-  <p class="intro">I'm an engineer with 18+ years across software engineering, DevOps, SRE, release engineering and security automation, working as architect and team lead. I'm currently at Globant, and I use agentic AI heavily in my day-to-day engineering work.</p>
   <p class="contact"><a href="mailto:contact@carlosantelo.com">contact@carlosantelo.com</a></p>
+  <h2>Profile</h2>
+  <p class="intro">I've worked in software for over 18 years, mostly in DevOps, SRE, release engineering and security automation. I've led teams of up to 11 engineers, with developers, SDETs, DevOps and DevSecOps engineers among the people I've managed, and worked on internal CI/CD tooling used by hundreds of developers. This year my day-to-day changed, and most of my work is now development through agentic loops.</p>
+  <p class="intro">I use AI all day at work, and when I close the work laptop I open my own and keep going. Around December 2025 it felt like one of those big qualitative jumps, and it has kept accelerating since. That's what convinced me AI safety should be the priority, and it's where I want to move.</p>
+  <p class="more"><a href="about.html">More about me →</a></p>
 </header>
 
 <section>
@@ -76,11 +85,11 @@
   <div class="job">
     <div class="job-head"><h3>Globant</h3><span class="dates">May 2019 – present</span></div>
     <ul>
-      <li><strong>Glob.AI OS</strong>, Globant's enterprise AI platform (2025 – present). DevOps lead, working with product on release and distribution: how the platform is versioned and published, and how customers get it and its documentation. Working with fully agentic development throughout 2026.</li>
+      <li><strong>Glob.AI OS</strong>, Globant's enterprise AI platform (2025 – present). DevOps lead for release and distribution, working with product on how the platform is versioned, published and delivered to customers. Fully agentic development in 2026.</li>
       <li><strong>Security team lead, US sports &amp; entertainment venue</strong> (2024 – 2025). Took over the team with new staff and a mandate to automate; scope covered GRC, pentesting and threat modeling. Built a toolkit integrating data sources into automated reports, tests and monitoring for threat-surface analysis.</li>
-      <li><strong>Data platform, global design-software company</strong> (2022 – 2024). Python tooling for schema backward-compatibility and performance: test harnesses, transpilers and the database transformations. Supervised JavaScript developers on a connected-data export; split large bulk extractions with heuristics that balanced throughput against SQL connection limits; AWS DMS, Glue and Aurora operations and SQL tuning.</li>
-      <li><strong>Architect, AI testing startup</strong> (2021 – 2022). Designed the original auth system and permission model and the asset-management server; proposed a fix for unreliable blocking API calls using caching and resumable operations, avoiding a major rewrite; contributed across backend code, release automation and AWS infrastructure.</li>
-      <li><strong>Industrial automation company</strong> (2019 – 2021). Helped maintain a custom CI/CD platform used by dozens of teams: build dispatch from webhook payloads, status reporting, cleanup of abandoned branches. Later, a “pipeline of pipelines” project providing best practices to other teams, Kubernetes cluster provisioning tests, and certificate and DNS automation.</li>
+      <li><strong>Data platform, global design-software company</strong> (2022 – 2024). Python tooling for schema backward-compatibility and performance: test harnesses, query transpilers and database transformations. Supervised JavaScript developers building the data-export service; split large bulk extractions with heuristics that balanced throughput against SQL connection limits; AWS DMS, Glue and Aurora operations and SQL tuning.</li>
+      <li><strong>AI test-automation product incubated inside Globant</strong> (2021 – 2022). Contributed specific pieces: the initial auth system and permission model, and the asset-management server; proposed a fix for unreliable blocking API calls using caching and resumable operations, avoiding a major rewrite; contributed across backend code, release automation and AWS infrastructure.</li>
+      <li><strong>Industrial automation company</strong> (2019 – 2021). Helped maintain a custom CI/CD platform used by dozens of teams: build dispatch from webhook payloads, status reporting, cleanup of abandoned branches. Later, a "pipeline of pipelines" project providing best practices to other teams, Kubernetes cluster provisioning tests, and certificate and DNS automation.</li>
       <li><strong>Insurance technology company</strong> (2019 – 2020). Developer-productivity team and release-train rotation; contributed to migrating ad-hoc Jenkins jobs to a pipeline library with a repository scanner.</li>
     </ul>
   </div>

@@ -11,12 +11,15 @@
     --muted: #6b6a64;
     --rule: #e2e0d8;
     --paper: #fbfaf6;
-    --accent: #2f5d50;
+    --accent: #2f6fa3;
+    --celeste: #75aadb;
   }
   @media (prefers-color-scheme: dark) {
-    :root { --ink: #e9e7e0; --muted: #a29f95; --rule: #34332f; --paper: #161615; --accent: #8fc1ad; }
+    :root { --ink: #e9e7e0; --muted: #a29f95; --rule: #34332f; --paper: #161615; --accent: #9cc6ea; --celeste: #75aadb; }
   }
   * { box-sizing: border-box; }
+  body { border-top: 4px solid var(--celeste); }
+  h2 { border-bottom-color: var(--celeste) !important; }
   html { -webkit-text-size-adjust: 100%; }
   body {
     margin: 0; background: var(--paper); color: var(--ink);
@@ -58,6 +61,9 @@
   nav a { margin-right: 1.1rem; }
   nav a[aria-current] { color: var(--ink); text-decoration: none; font-weight: 600; }
   .plain-list { padding-left: 1.1rem; }
+  p.plain + p.plain { margin-top: .9rem; }
+  /* celeste accents */
+  li::marker { color: var(--celeste); }
 </style>
 </head>
 <body>
@@ -69,9 +75,11 @@
 </header>
 
 <section>
-  <h2>Interests</h2>
-  <p class="plain">I'm interested in systems thinking, socio-technical systems and meta-rationality: how people, organizations and technology shape each other, and how to reason well when no single framework fits the situation.</p>
-  <p class="plain">I want to transition into AI safety. I believe getting AI safety right should be the priority, and it's where I want to focus my work.</p>
+  <h2>About me</h2>
+  <p class="plain">I'm from Uruguay and self-taught. I learned through online resources, the local open-source community and the job itself, and that's still how I learn.</p>
+  <p class="plain">I've always been interested in <a href="https://www.youtube.com/watch?v=EbLh7rZ3rhU">systems thinking</a>, socio-technical systems and meta-rationality, in how people, organizations and technology shape each other. Outside of software I read a lot of fiction, history and philosophy, and I'm a fan of martial arts.</p>
+  <p class="plain">Lately I've been working on AI services and governance for enterprises, and building with these systems every day. It really feels like an intelligence explosion could come as soon as within a year, and if it does, getting AI safety right matters more than anything else I could be working on. The feeling reminds me of Albert Bartlett's <a href="https://www.youtube.com/watch?v=kZA9Hnp3aV4">lecture on exponential growth</a>, and his point that people have no intuitive feel for it. I can't know the timeline, and nobody can, but when the worst case is that bad it makes sense to minimize the maximum loss. So I want to move into AI safety as a builder, working on the infrastructure and engineering that safety research needs.</p>
+  <p class="plain">I see two paths, and I think we need both. One is AI control, which assumes a model might be working against you and designs monitoring and protocols so it couldn't cause a catastrophe even if it tried. The other is closer to John Vervaeke and Shawn Coyne's <em>Mentoring the Machines</em>. Intelligence isn't the same as rationality or wisdom, and bringing capable systems to maturity may look more like mentoring than programming. That second path is part of why I think the humanities have a role to play here too. Nobody has a complete or certain answer yet, so the more people working on these problems and bouncing ideas off each other, the better.</p>
 </section>
 
 <section>
@@ -84,6 +92,7 @@
     <li><em>The Field Guide to Understanding 'Human Error'</em>, Sidney Dekker</li>
     <li><em>The Fifth Discipline Fieldbook</em>, Peter Senge et al.</li>
     <li><em>The New Economics</em>, W. Edwards Deming</li>
+    <li><a href="https://www.youtube.com/watch?v=EbLh7rZ3rhU">Systems Thinking</a>, Russell Ackoff (talk)</li>
     <li><em>Liminal Thinking</em>, Dave Gray</li>
     <li><em>Metaphors We Live By</em>, George Lakoff and Mark Johnson</li>
     <li><em>Practical Induction</em>, Elijah Millgram</li>
